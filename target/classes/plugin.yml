@@ -1,0 +1,21 @@
+name: ArcaneCassino
+version: 1.0
+main: com.arcanecassino.ArcaneCassino
+api-version: 1.21
+commands:
+  cassino:
+    description: Comandos do ArcaneCassino
+    usage: /<command> [args]
+permissions:
+  arcanecassino.place:
+    description: Permite colocar e remover crates
+    default: op
+  arcanecassino.use:
+    description: Permite usar crates
+    default: true
+  arcanecassino.givekey:
+    description: Permite dar chaves
+    default: op
+  arcanecassino.admin:
+    description: Permite recarregar a configuração
+    default: op

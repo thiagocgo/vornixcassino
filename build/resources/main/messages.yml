@@ -1,0 +1,39 @@
+prefix: "&8[&6Vornix&5MC&8] "
+messages:
+  # Permissões e Erros Gerais
+  player-only: "&cEste comando só pode ser usado por jogadores!"
+  no-permission: "&cVocê não tem permissão para usar este comando!"
+  invalid-subcommand: "&cSubcomando inválido!"
+  player-not-found: "&cJogador não encontrado!"
+
+  # Comandos de Admin
+  usage-crate: "&cUso: /cassino crate <place|remove> [tipo|nearest]"
+  usage-givekey: "&cUso: /cassino givekey <tipo> <jogador> [quantidade]"
+  invalid-crate-type: "&cTipo de crate inválido: {type}."
+  invalid-crate-id: "&cID de crate inválido!"
+  keys-given: "&aVocê deu {amount} chave(s) de {type} para {player}!"
+  keys-given-offline: "&a{amount} chave(s) da crate &e{type} &adadas a &f{player} &a(offline)."
+  config-reloaded: "&aConfiguração recarregada com sucesso!"
+  crate-placed: "&aCrate {type} colocada com sucesso!"
+  crate-removed: "&aCrate removida com sucesso!"
+
+  # Interações com Crates
+  invalid-crate: "&cCrate inválida ou não configurada!"
+  crate-break-denied: "&cVocê não tem permissão para quebrar esta crate!"
+  wrong-key: "&cEsta chave não pertence a esta crate!"
+  no-valid-key: "&cVocê precisa de uma chave válida para abrir esta crate!"
+
+  # Animação e Recompensas
+  wait-animation: "&cAguarde a sua vez. Há alguém usando esta crate!"
+  cannot-close-animation: "&cVocê não pode fechar o menu enquanto a roleta gira!"
+  animation-cancelled: "&cVocê se desconectou. Sua chave foi devolvida."
+  reward-received: "&aVocê ganhou: {item}!"
+  crate-opened-broadcast: "&6{player} abriu uma {crate_display}!"
+  rare-item-broadcast: "&6{player} conseguiu um item RARÍSSIMO ({item}) na {crate_display}!"
+
+  # Sistema Anti-Perda (NOVO)
+  inventory-full: "&eSeu inventário estava cheio! O item foi jogado aos seus pés."
+
+  # Daily Crate Específicos
+  daily-crate-cooldown: "&cVocê já abriu a Daily Crate! Volte em &e{time}&c."
+  animation-cancelled-daily: "&c&lVocê fechou a Daily Crate! Você pode tentar abrir novamente."

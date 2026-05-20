@@ -1,0 +1,15 @@
+vip:
+  material: MAGENTA_SHULKER_BOX
+  display-name: "&d&lCaixa VIP"
+  preview-size: 27
+  slots-uteis: 18
+  keys:
+    item: TRIPWIRE_HOOK
+    display-name: "&d&lChave `VIP`"
+  items:
+    COAL:
+      material: COAL
+      amount: 32
+      display-name: "&7Carvão Bruto"
+      enchantments: []
+      chance: 15

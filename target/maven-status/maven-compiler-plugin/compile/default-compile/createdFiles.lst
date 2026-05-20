@@ -1,0 +1,10 @@
+com\arcanecassino\command\CassinoCommand.class
+com\arcanecassino\ArcaneCassino.class
+com\arcanecassino\config\ConfigHandler$CrateConfig.class
+com\arcanecassino\config\ConfigHandler.class
+com\arcanecassino\key\KeyManager.class
+com\arcanecassino\config\MessageHandler.class
+com\arcanecassino\item\CustomItem.class
+com\arcanecassino\crate\CrateObject.class
+com\arcanecassino\ui\InventoryUI.class
+com\arcanecassino\crate\CrateManager.class

@@ -1,0 +1,15 @@
+daily:
+  material: ORANGE_SHULKER_BOX
+  display-name: "&6&lCaixa Diária"
+  preview-size: 27
+  slots-uteis: 18
+  keys:
+    item: TRIPWIRE_HOOK
+    display-name: "&6&lChave Diária"
+  items:
+    COAL:
+      material: COAL
+      amount: 32
+      display-name: "&7Carvão Bruto"
+      enchantments: []
+      chance: 15

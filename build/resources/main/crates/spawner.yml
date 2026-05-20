@@ -1,0 +1,15 @@
+spawner:
+  material: LIME_SHULKER_BOX
+  display-name: "&a&lCaixa Spawners"
+  preview-size: 27
+  slots-uteis: 18
+  keys:
+    item: TRIPWIRE_HOOK
+    display-name: "&a&lChave Spawner"
+  items:
+    COAL:
+      material: COAL
+      amount: 32
+      display-name: "&7Carvão Bruto"
+      enchantments: []
+      chance: 15

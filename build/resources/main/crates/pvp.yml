@@ -1,0 +1,9 @@
+pvp:
+  material: RED_SHULKER_BOX
+  display-name: "&c&lCrate PVP"
+  preview-size: 27
+  slots-uteis: 18
+  keys:
+    item: TRIPWIRE_HOOK
+    display-name: "&c&lChave PVP"
+  items:

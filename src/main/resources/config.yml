@@ -1,0 +1,17 @@
+debug: false
+
+# Comando executado quando o jogador usa apenas /cassino
+teleport-command: "warp casino"
+
+expected-worlds:
+  - world
+  - teste
+
+# Configurações globais da animação
+animation:
+  roulette:
+    cycle-duration: 3 # Tempo de giro (em segundos)
+    sound-cycle: BLOCK_DISPENSER_DISPENSE # Som de "tic-tac" ao rodar
+    sound-final: ENTITY_PLAYER_LEVELUP # Som ao revelar o ganhador
+    particle-cycle: VILLAGER_HAPPY # Partícula gerada no giro
+    particle-final: FIREWORKS_SPARK # Partícula gerada na vitória
